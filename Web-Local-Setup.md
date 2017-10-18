@@ -1,0 +1,11 @@
+To set up the web server locally you will need:
+* PHP 7+
+* MySQL
+* Composer
+* Git
+
+## Installation
+1. Clone the project from GitHub and position yourself in the "<Project Root>/Web" folder.  
+2. Run `composer install` to install all 3rd party dependencies.  
+3. Run `php bin/console assets:install --symlink` to publish all static files provided by dependencies.  
+4. Run `php bin/console server:run` and keep open to serve a server locally. The local URL will be shown in the console.
