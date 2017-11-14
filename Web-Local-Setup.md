@@ -9,3 +9,10 @@ To set up the web server locally you will need:
 2. Run `composer install` to install all 3rd party dependencies.  
 3. Run `php bin/console assets:install --symlink` to publish all static files provided by dependencies.  
 4. Run `php bin/console server:run` and keep open to serve a server locally. The local URL will be shown in the console.
+
+## Login and Registration testing
+
+1. Register on https://mailtrap.io/
+2. Open demo inbox on Mailtrap and choose Symfony integration
+3. Open config.yml in Web project (Web/app/config.yml)
+4. Copy configuration from Maildrop to config.yml instead of swiftmailer
