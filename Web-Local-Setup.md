@@ -15,4 +15,4 @@ To set up the web server locally you will need:
 1. Register on https://mailtrap.io/
 2. Open demo inbox on Mailtrap and choose Symfony integration
 3. Open config.yml in Web project (Web/app/config.yml)
-4. Copy configuration from Maildrop to config.yml instead of swiftmailer
+4. Copy configuration from Mailtrap to config.yml instead of swiftmailer
