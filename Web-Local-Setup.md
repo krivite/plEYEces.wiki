@@ -10,6 +10,8 @@ To set up the web server locally you will need:
 3. Run `php bin/console assets:install --symlink` to publish all static files provided by dependencies.  
 4. Run `php bin/console server:run` and keep open to serve a server locally. The local URL will be shown in the console.
 
+If you want to use database seeder that sets inital values run `php bin/console doctrine:fixtures:load`
+
 ## Login and Registration testing
 
 1. Register on https://mailtrap.io/
